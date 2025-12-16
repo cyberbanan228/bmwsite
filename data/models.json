@@ -1,0 +1,27 @@
+[
+  {
+    "id": "g30",
+    "name": "BMW 5 Series G30",
+    "series": "5",
+    "years": "2017–2023",
+    "body": "Sedan",
+    "power": "184–530 hp",
+    "images": [
+      "series-5/g30/1.jpg",
+      "series-5/g30/2.jpg",
+      "series-5/g30/3.jpg"
+    ]
+  },
+  {
+    "id": "f90",
+    "name": "BMW M5 F90",
+    "series": "M",
+    "years": "2018–2023",
+    "body": "Sedan",
+    "power": "600–635 hp",
+    "images": [
+      "m/f90/1.jpg",
+      "m/f90/2.jpg"
+    ]
+  }
+]
